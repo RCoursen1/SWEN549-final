@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/bill"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#D3D3D3"
+
+            />
+
+        <EditText
+            android:id="@+id/etBill"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:inputType="numberDecimal"
+            android:textColor="#3399FF"
+            android:textSize="18sp"
+            android:textAlignment="center"
+            android:background="@android:color/transparent"
+            android:hint="0.00"
+            android:imeOptions="actionNext"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        >
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/tip"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#D3D3D3"
+
+
+            />
+
+        <EditText
+            android:id="@+id/etTipPercent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:inputType="numberDecimal"
+            android:textColor="#3399FF"
+            android:textSize="18sp"
+            android:textAlignment="center"
+            android:background="@android:color/transparent"
+            android:hint="@string/_0"
+            android:imeOptions="actionDone"
+
+            />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:background="#FF0000"
+
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+
+        >
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tip ($)"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#D3D3D3"
+            android:padding="6dp"
+
+            />
+
+        <TextView
+            android:id="@+id/tvTipAmount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/_0_00"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:textAlignment="center"
+            android:background="#90EE90"
+            android:padding="6dp"
+
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/total"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:background="#D3D3D3"
+            android:padding="6dp"
+
+            />
+
+        <TextView
+            android:id="@+id/tvTotal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="$0.00"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:textAlignment="center"
+            android:background="#90EE90"
+            android:padding="6dp"
+
+            />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="CALCULATE"
+        android:textSize="18sp"
+        android:textColor="#000000"
+        android:backgroundTint="#00CC00"
+        android:textStyle="bold"
+        />
+
+</LinearLayout>
